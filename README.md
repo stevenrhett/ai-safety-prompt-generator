@@ -2,8 +2,14 @@
 
 ## Demo
 
-**[📹 Watch Demo Video](https://www.loom.com/share/e170a8db26004664a87d7fd4faa32a5b)**
-
+![AI Safety Prompt Generator Demo](<div>
+    <a href="https://www.loom.com/share/e170a8db26004664a87d7fd4faa32a5b">
+      <p>PyCharm ai_safety_prompt_generator: Sept2025 - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/e170a8db26004664a87d7fd4faa32a5b">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/e170a8db26004664a87d7fd4faa32a5b-4a2c58aa2e2028e6-full-play.gif">
+    </a>
+  </div>)
 See the AI Safety Prompt Generator in action with this walkthrough video.
 ## Description
 This Python terminal app generates customized AI safety and privacy reviewer prompts based on user input or command-line arguments. It follows NIST AI RMF guidelines, OWASP LLM Top-10 risks, and HIPAA data-minimization principles.
