@@ -1,5 +1,11 @@
 # AI Safety & Privacy Reviewer Prompt Generator
 
+## Demo
+
+See the AI Safety Prompt Generator in action:
+
+<div style="position: relative; padding-bottom: 66.29834254143645%; height: 0;"><iframe src="https://www.loom.com/embed/e170a8db26004664a87d7fd4faa32a5b?sid=4a098edb-b41d-41f5-b82b-6fd7873f6500" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
+
 ## Description
 This Python terminal app generates customized AI safety and privacy reviewer prompts based on user input or command-line arguments. It follows NIST AI RMF guidelines, OWASP LLM Top-10 risks, and HIPAA data-minimization principles.
 
