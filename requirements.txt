@@ -1,0 +1,9 @@
+# AI Safety & Privacy Reviewer Prompt Generator
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Python standard library modules used:
+# - argparse (command-line argument parsing)
+# - sys (system-specific parameters and functions)
+
+# Minimum Python version: 3.6+
