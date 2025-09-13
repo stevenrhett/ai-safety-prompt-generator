@@ -7,7 +7,7 @@
       <p>PyCharm ai_safety_prompt_generator: Sept2025 - Watch Video</p>
     </a>
     <a href="https://www.loom.com/share/e170a8db26004664a87d7fd4faa32a5b">
-      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/e170a8db26004664a87d7fd4faa32a5b-4a2c58aa2e2028e6-full-play.gif">
+      <img style="max-width:350px;" src="https://cdn.loom.com/sessions/thumbnails/e170a8db26004664a87d7fd4faa32a5b-4a2c58aa2e2028e6-full-play.gif">
     </a>
   </div>)
 See the AI Safety Prompt Generator in action with this walkthrough video.
@@ -16,7 +16,7 @@ This Python terminal app generates customized AI safety and privacy reviewer pro
 
 ## Requirements
 - Python 3.6 or higher
-- No external dependencies (uses Python standard library only)
+- No external dependencies (uses a Python standard library only)
 
 ## Setup
 
@@ -88,7 +88,7 @@ aisafety
 - `--country`: Country or region (default: "US")
 - `--context`: Context for the prompt/output use (default: "Healthcare chatbot")
 - `--data_types`: Data types like PII, financial, health, client secrets (default: "PII, PHI")
-- `--sharing`: Sharing scope - "private", "internal team", or "public web" (default: "internal team")
+- `--sharing`: Sharing scope—"private," "internal team", or "public web" (default: "internal team")
 - `--risk_tolerance`: Risk tolerance - "low", "med", or "high" (default: "low")
 
 ### Interactive Mode
