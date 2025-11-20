@@ -1,0 +1,43 @@
+# AI Safety Prompt Generator Configuration
+# Copy this file to config.yaml and customize as needed
+
+# Logging configuration
+logging:
+  level: INFO  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  file: ai_safety_audit.log
+  format: json  # json or text
+
+# Security settings
+security:
+  max_input_length: 500
+  max_file_size: 10485760  # 10 MB in bytes
+  max_attempts: 3
+  allowed_extensions:
+    - .txt
+    - .md
+    - .json
+    - .yaml
+
+# Rate limiting
+rate_limits:
+  file_operations_per_minute: 10
+
+# Default values
+defaults:
+  country: US
+  context: Healthcare chatbot
+  data_types: PII, PHI
+  sharing: internal team
+  risk_tolerance: low
+
+# Output settings
+output:
+  file_permissions: 0o600  # User read/write only
+  atomic_writes: true
+
+# Audit settings
+audit:
+  enabled: true
+  log_inputs: true
+  log_outputs: false  # Don't log full output (may contain sensitive data)
+  retention_days: 90
