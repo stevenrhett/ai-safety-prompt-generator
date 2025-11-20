@@ -1,9 +1,36 @@
 # AI Safety & Privacy Reviewer Prompt Generator
-# This project uses only Python standard library modules
-# No external dependencies required
+# Production dependencies (v2.0.0)
 
-# Python standard library modules used:
-# - argparse (command-line argument parsing)
-# - sys (system-specific parameters and functions)
-
-# Minimum Python version: 3.6+
+# This project intentionally has NO external dependencies
+# to minimize supply chain attack surface and maintain security.
+#
+# All functionality uses Python standard library:
+# - argparse (command-line parsing)
+# - sys (system operations)
+# - os (operating system interface)
+# - pathlib (file path operations)
+# - logging (audit logging)
+# - tempfile (secure temporary files)
+# - typing (type hints)
+# - re (regular expressions)
+# - json (JSON formatting)
+# - time (rate limiting)
+# - datetime (timestamps)
+# - collections (data structures)
+# - hashlib (hashing - imported but not used)
+#
+# Minimum Python version: 3.9
+#
+# For development dependencies, install with:
+#   pip install -e ".[dev]"
+#
+# Development dependencies are defined in pyproject.toml:
+# - pytest (testing)
+# - pytest-cov (coverage)
+# - pytest-timeout (test timeouts)
+# - mypy (type checking)
+# - ruff (linting)
+# - black (formatting)
+# - bandit (security scanning)
+# - safety (dependency scanning)
+# - pre-commit (git hooks)

@@ -173,9 +173,21 @@ Thumbs.db
 
 # Generated output files
 safety_reviewer_prompt.txt
-*.txt
+output*.txt
+output*.md
+output*.json
+output*.yaml
 !requirements.txt
 !README.md
+
+# Application-specific files
+config.yaml
+ai_safety_audit.log
+*.log
+
+# Temporary files
+.*.tmp
+*.tmp
 
 # Virtual environment folders
 myproject/

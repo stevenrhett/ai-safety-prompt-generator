@@ -1,0 +1,14 @@
+# Safety vulnerability scanning configuration
+security:
+  # Ignore specific vulnerabilities (only if absolutely necessary)
+  ignore-vulnerabilities:
+    # Example (remove if not needed):
+    # 12345:
+    #   reason: "False positive - not applicable to our use case"
+    #   expires: "2025-12-31"
+
+  # Continue on error
+  continue-on-error: false
+
+  # Report only production dependencies
+  ignore-unpinned-requirements: false
